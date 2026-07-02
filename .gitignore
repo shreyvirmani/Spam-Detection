@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.env
+
+.ipynb_checkpoints/
+notebooks/*.pkl
+
+data/*.csv
+data/*.tsv
+data/*.xlsx
+data/*.zip
