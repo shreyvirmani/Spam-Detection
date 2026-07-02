@@ -26,7 +26,7 @@ def load_assets():
 model, vectorizer = load_assets()
 
 st.title("📩Spam Detection")
-st.write("Enter an SMS message and the model will predict whether it is spam or not spam.")
+st.write("Enter an Email message and the model will predict whether it is a spam or not spam.")
 
 message = st.text_area("Enter your message👇")
 
